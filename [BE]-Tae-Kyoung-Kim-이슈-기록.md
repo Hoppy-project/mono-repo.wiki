@@ -20,4 +20,4 @@ Github Actions와 Docker를 이용한 CI/CD 구축기
 * 블로그 작성 예정
 
 로깅 기능 구현하기
-* 블로그 작성 예정
+* https://braindisk.tistory.com/123
