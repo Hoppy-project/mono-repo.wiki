@@ -1,12 +1,15 @@
 Spring Rest Docs 적용기
 * https://braindisk.tistory.com/120 (작성 중)
 
+Github Actions와 Docker를 이용한 CI/CD 구축기
+* https://braindisk.tistory.com/69?category=1057242 (변경사항 반영하여 다시 다듬을 예정)
+
+테스트 코드 커버리지 측정을 위한 Jacoco 적용기
+* 블로그 작성 예정
+
 무한 스크롤 기능 구현
 * https://github.com/Hoppy-project/mono-repo/issues/10
 * 블로그 작성 예정
-
-Github Actions와 Docker를 이용한 CI/CD 구축기
-* https://braindisk.tistory.com/69?category=1057242 (변경사항 반영하여 다시 다듬을 예정)
 
 모임 가입 동시성 이슈 해결
 * https://github.com/Hoppy-project/mono-repo/issues/32
@@ -14,9 +17,6 @@ Github Actions와 Docker를 이용한 CI/CD 구축기
 
 좋아요 정합성 이슈 해결
 * https://github.com/Hoppy-project/mono-repo/issues/34
-* 블로그 작성 예정
-
-테스트 코드 커버리지 측정을 위한 Jacoco 적용기
 * 블로그 작성 예정
 
 로깅 기능 구현하기
