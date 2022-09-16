@@ -21,3 +21,6 @@ Github Actions와 Docker를 이용한 CI/CD 구축기
 
 로깅 기능 구현하기
 * https://braindisk.tistory.com/123
+
+인덱스 설정으로 중복 검사 기능 속도 개선하기
+* https://braindisk.tistory.com/119
