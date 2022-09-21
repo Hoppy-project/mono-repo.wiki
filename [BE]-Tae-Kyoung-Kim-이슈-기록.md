@@ -2,7 +2,7 @@ Spring Rest Docs 적용기
 * https://braindisk.tistory.com/120 (작성 중)
 
 Github Actions와 Docker를 이용한 CI/CD 구축기
-* https://braindisk.tistory.com/69?category=1057242 (변경사항 반영하여 다시 다듬을 예정)
+* https://braindisk.tistory.com/69?category=1057242 (새로운 서버 아키텍처에 맞게 수정할 예정)
 
 테스트 코드 커버리지 측정을 위한 Jacoco 적용기
 * 블로그 작성 예정
