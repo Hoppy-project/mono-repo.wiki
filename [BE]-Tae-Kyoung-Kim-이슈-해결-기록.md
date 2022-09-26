@@ -25,5 +25,8 @@ Github Actions와 Docker를 이용한 CI/CD 구축기
 인덱스 설정으로 중복 검사 기능 속도 개선하기
 * https://braindisk.tistory.com/119
 
-실 서비스를 위한 새로운 서버 아키텍처 설계 및 구현
+실 서비스를 위한 새로운 서버 아키텍처 설계 및 구현 (쿠버네티스 사용)
 * ...
+
+알람 기능 구현하기
+* WebSocket vs SSE 어떤 걸 사용할까? https://braindisk.tistory.com/136
