@@ -16,7 +16,7 @@ Github Actions와 Docker를 이용한 CI/CD 구축기
 * https://braindisk.tistory.com/89?category=1064927
 
 좋아요 정합성 이슈 해결
-* https://github.com/Hoppy-project/mono-repo/issues/34
+* 깃헙 이슈: https://github.com/Hoppy-project/mono-repo/issues/34
 * 블로그 작성 예정
 
 로깅 기능 구현하기
@@ -28,5 +28,6 @@ Github Actions와 Docker를 이용한 CI/CD 구축기
 실 서비스를 위한 새로운 서버 아키텍처 설계 및 구현 (쿠버네티스 사용)
 * ...
 
-알람 기능 구현하기
+알림 기능 구현하기
 * WebSocket vs SSE 어떤 걸 사용할까? https://braindisk.tistory.com/136
+* 알림 기능 구현: https://braindisk.tistory.com/137
