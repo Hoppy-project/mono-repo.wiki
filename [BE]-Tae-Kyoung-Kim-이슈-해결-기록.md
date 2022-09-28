@@ -30,4 +30,4 @@ Github Actions와 Docker를 이용한 CI/CD 구축기
 
 알림 기능 구현하기
 * WebSocket vs SSE 어떤 걸 사용할까? https://braindisk.tistory.com/136
-* 알림 기능 구현: https://braindisk.tistory.com/137
+* 구현하기: https://braindisk.tistory.com/137
